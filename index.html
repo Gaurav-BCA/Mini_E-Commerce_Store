@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Left Vertical Navigation -->
+    <nav class="sidebar">
+        <div class="logo">Logo</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+        <div class="search-bar">
+            <input type="text" placeholder="Search products...">
+            <button><span>🔍</span></button>
+        </div>
+
+        <div class="products-container">
+            <div class="products">
+                <div class="product">
+                    <img src="/images/product1.jpg" alt="MEN SHOES">
+                    <h3>MEN SHOES</h3>
+                    <p>$78.00</p>
+                    <button class="add-to-cart" data-id="1" data-name = "MEN SHOES" data-price="78">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product2.jpg" alt="HIGH TOP SNEAKER">
+                    <h3>HIGH TOP SNEAKER</h3>
+                    <p>$56.00</p>
+                    <button class="add-to-cart" data-id="2" data-name = "HIGH TOP SNEAKER" data-price="56">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product3.jpg" alt="NIKE JORDAN">
+                    <h3>NIKE JORDAN</h3>
+                    <p>$28.00</p>
+                    <button class="add-to-cart" data-id="3" data-name = "NIKE JORDAN" data-price="28">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product4.jpg" alt="RUNNING SHOES">
+                    <h3>RUNNING SHOES</h3>
+                    <p>$30.00</p>
+                    <button class="add-to-cart" data-id="4" data-name = "RUNNING SHOES" data-price="30">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product5.jpg" alt="LACE SNEAKER">
+                    <h3>LACE SNEAKER</h3>
+                    <p>$26.00</p>
+                    <button class="add-to-cart" data-id="5" data-name = "LACE SNEAKER" data-price="26">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product6.jpg" alt="BOYS SHOES">
+                    <h3>BOYS SHOES</h3>
+                    <p>$24.00</p>
+                    <button class="add-to-cart" data-id="6" data-name = "BOYS SHOES" data-price="24">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product7.jpg" alt="FORMAL SHOES">
+                    <h3>FORMAL SHOES</h3>
+                    <p>$22.00</p>
+                    <button class="add-to-cart" data-id="7" data-name = "FORMAL SHOES" data-name="FORMAL SHOES" data-price="22">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product8.jpg" alt="GLIDERIDE MAX">
+                    <h3>GLIDERIDE MAX</h3>
+                    <p>$18.00</p>
+                    <button class="add-to-cart" data-id="8" data-name = "GLIDERIDE MAX" data-price="18">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product9.jpg" alt="RATIO SHOES">
+                    <h3>RATIO SHOES</h3>
+                    <p>$29.00</p>
+                    <button class="add-to-cart" data-id="9" data-name = "RATIO SHOES" data-price="29">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product10.jpg" alt="SNEAKER">
+                    <h3>SNEAKER</h3>
+                    <p>$5.00</p>
+                    <button class="add-to-cart" data-id="10" data-name = "SNEAKER" data-price="5">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product11.jpg" alt="SCHOOL SHOES">
+                    <h3>SCHOOL SHOES</h3>
+                    <p>$19.00</p>
+                    <button class="add-to-cart" data-id="11" data-name = "SCHOOL SHOES" data-price="19">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="/images/product12.jpg" alt="CASUAL SNEAKER">
+                    <h3>CASUAL SNEAKER</h3>
+                    <p>$27.00</p>
+                    <button class="add-to-cart" data-id="12" data-name = "CASUAL SNEAKER" data-price="27">Add to Cart</button>
+                </div>
+
+                <!-- Add more products -->
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>© 2025 Mini E-Commerce. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart">
+        <div class="cart-header">
+            <span class="cart-logo">🛒</span>
+            <h2>Your Cart</h2>
+        </div>
+        <div id="cart-items-container">
+            <div class="cart-grid" id="cart-items"></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: $<span id="total-price">0.00</span>
+            </div>
+            <button class="buy-button">Buy</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
