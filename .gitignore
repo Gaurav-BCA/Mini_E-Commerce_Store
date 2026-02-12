@@ -1,0 +1,10 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Presentation files
+*.pptx
+*.ppt
+
+# Node modules (if any in future)
+node_modules/
