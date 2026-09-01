@@ -43,3 +43,6 @@ A simple, responsive e-commerce website built with HTML, CSS, and JavaScript.
 ## License
 
 This project is for educational purposes.
+
+
+i will maintain it with time.
